@@ -2,7 +2,7 @@
    SITE CONFIG — fill these in when the details are ready.
    Empty strings show a "coming soon" placeholder on the site.
    ========================================================================== */
-var RSVP_URL = 'https://forms.gle/JcXzVapjL1VgZuBfA';        // Google Forms link, e.g. 'https://forms.gle/...'
+var RSVP_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSf4qtJ1M0Ehvh4qfxl0XjmE027FM-VeGci6j1-HW-6LzHfgUw/viewform?usp=sharing&ouid=109473018038482114287';        // Google Forms link, e.g. 'https://forms.gle/...'
 var GIFT_IBAN = '';       // Oona Karls, euro account, e.g. 'FI00 0000 0000 0000 00'
 var GIFT_USD = '';        // Weston Karls, how to send dollars (e.g. 'Zelle: ...')
 /* ======================================================================== */
